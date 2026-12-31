@@ -1,104 +1,56 @@
-# Hospital & Clinic Management System
+<div align="center">
 
-A professional frontend for a Hospital & Clinic Management System built with React + Vite + Tailwind CSS.
+<img src="./assets/repo-banner.svg" alt="MEDILINK HOSPITAL UI" width="100%" />
 
-## 👨‍💻 Developer
-**Neeraj Yadav** — B.Sc. Computer Science Project, Thakur College of Science & Commerce, Mumbai  
-[GitHub](https://github.com/neerajjyadavv11) · [LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) · [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com)
+<br/>
+
+[![Live Demo](https://img.shields.io/badge/Live_Site-Online-01B8AA?style=for-the-badge)](https://neerajjyadavv11.github.io/medilink-hospital-ui/) [![GitHub Repo](https://img.shields.io/badge/Source-GitHub-1B1D24?style=for-the-badge&logo=github)](https://github.com/neerajjyadavv11/medilink-hospital-ui) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Neeraj_Yadav-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neerajjyadavv11@gmail.com)
+
+</div>
 
 ---
 
-## 🚀 Getting Started
+### Overview
+
+Responsive React + Vite clinical operations interface supporting role-aware demo sign-in, password reset & OTP flows, patient/doctor directories, appointment scheduling, reports, and persistent light/dark theme switching.
+
+- **Live Deployment:** [https://neerajjyadavv11.github.io/medilink-hospital-ui/](https://neerajjyadavv11.github.io/medilink-hospital-ui/)
+- **Author Profile:** [github.com/neerajjyadavv11](https://github.com/neerajjyadavv11)
+
+---
+
+### Architecture & Key Modules
+
+| Module / Path | Responsibility |
+|---|---|
+| `src/pages/Welcome.jsx`, `Login.jsx`, `Register.jsx` | Authentication entry workflow with role presets and password strength meter |
+| `src/pages/dashboard/Dashboard.jsx` | Clinical KPI summary cards, schedules, and activity views |
+| `Patients.jsx`, `Doctors.jsx`, `Appointments.jsx` | Searchable directories, appointment booking views, and clinical reporting screens |
+| `src/context/ThemeContext.jsx` & `AuthContext.jsx` | Global theme persistence and demo session state management |
+| `src/components/ui/` | Reusable `Button`, `Card`, `Badge`, `Input`, `Modal`, `Select`, and `Spinner` primitives |
+
+---
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,js,tailwind,vite,html,css&theme=dark" alt="Tech Stack" />
+</p>
+
+---
+
+### Local Development
 
 ```bash
-# Install dependencies
+git clone https://github.com/neerajjyadavv11/medilink-hospital-ui.git
+cd medilink-hospital-ui
 npm install
-
-# Start development server
 npm run dev
-
-# Build for production
-npm run build
 ```
 
 ---
 
-## 📁 Project Structure
+### Developer
 
-```
-src/
-├── components/
-│   ├── auth/        # AuthCard, PasswordStrengthMeter
-│   ├── layout/      # Sidebar, Navbar, DashboardLayout
-│   ├── shared/      # ThemeToggle
-│   └── ui/          # Button, Input, Card, Badge, Select, Spinner
-├── context/
-│   ├── AuthContext.jsx   # JWT-ready auth state
-│   └── ThemeContext.jsx  # Dark/Light mode
-├── pages/
-│   ├── Welcome.jsx
-│   ├── Login.jsx
-│   ├── Register.jsx
-│   ├── ForgotPassword.jsx
-│   ├── OTPVerification.jsx
-│   ├── ResetPassword.jsx
-│   └── dashboard/
-│       ├── Dashboard.jsx
-│       ├── Patients.jsx
-│       ├── Doctors.jsx
-│       ├── Appointments.jsx
-│       ├── Reports.jsx
-│       ├── Settings.jsx
-│       └── About.jsx
-├── utils/
-│   ├── cn.js         # Class merging utility
-│   ├── constants.js  # Mock data & app constants
-│   └── validators.js # Form validators
-├── App.jsx
-└── main.jsx
-```
-
----
-
-## 🔐 Demo Credentials
-
-| Role          | Email                       | Password     |
-|---------------|-----------------------------|--------------|
-| Admin         | admin@hospital.com          | Admin@123    |
-| Doctor        | doctor@hospital.com         | Doctor@123   |
-| Receptionist  | reception@hospital.com      | Recep@123    |
-| Patient       | patient@hospital.com        | Patient@123  |
-
----
-
-## 🛠 Tech Stack
-
-- **React 18** — UI library
-- **Vite** — Build tool
-- **Tailwind CSS v3** — Utility-first styling
-- **React Router v6** — Client-side routing
-- **Framer Motion** — Subtle animations
-- **Lucide React** — Icons
-- **React Hot Toast** — Notifications
-
----
-
-## ✅ Features
-
-- [x] Welcome / Landing page
-- [x] Login with role selection + demo credentials
-- [x] Registration with password strength meter
-- [x] Forgot Password → OTP Verification → Reset Password flow
-- [x] Dark / Light mode with system preference detection
-- [x] Protected and public route guards
-- [x] Dashboard with stats, recent appointments, quick actions
-- [x] Patients table with search & filter
-- [x] Doctors card grid with specialty filter
-- [x] Appointments with status tracking
-- [x] Reports with visual chart placeholder
-- [x] Settings — profile, password, notifications, appearance
-- [x] About page — project info & developer credit
-
----
-
-*Hospital & Clinic Management System · Developed by Neeraj Yadav*
+**Neeraj Yadav** — B.Sc. Computer Science (`2024 – Expected 2027`), Thakur College of Science & Commerce, Mumbai  
++91 84460 64681 · [neerajjyadavv11@gmail.com](mailto:neerajjyadavv11@gmail.com) · [LinkedIn](https://www.linkedin.com/in/neeraj-yadav-a53a84458/) · [Portfolio Dashboard](https://github.com/neerajjyadavv11)
